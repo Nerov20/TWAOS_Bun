@@ -1,0 +1,14 @@
+# Configurație locală – nu se încarcă pe GitHub
+.env
+
+# Baza de date locală
+*.db
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Medii virtuale
+venv/
+.venv/
